@@ -1,0 +1,181 @@
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Laundry Services - Hero</title>
+  <style>
+    /* Reset / base */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, Helvetica, sans-serif; color: #333; }
+
+    /* NAVBAR */
+    .navbar {
+      position: relative;
+      height: 72px;
+      display: block;
+      border-bottom: 1px solid rgba(0,0,0,0.05);
+      background: #fff;
+      padding: 0 24px;
+    }
+
+    .navbar .logo {
+      position: absolute;
+      left: 24px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-weight: 600;
+      font-size: 20px;
+      color: #2b2b2b;
+    }
+
+    /* centered nav links */
+    .navbar .nav {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      display: flex;
+      gap: 28px;
+      list-style: none;
+      font-size: 15px;
+      color: #6b6b6b;
+    }
+    .navbar .nav a {
+      text-decoration: none;
+      color: inherit;
+      padding: 6px 8px;
+    }
+    .navbar .nav a:hover { color: #1e90ff; }
+
+    .navbar .user {
+      position: absolute;
+      right: 24px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: #eaf5ff;
+      color: #1e6fe6;
+      padding: 8px 12px;
+      border-radius: 16px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    /* HERO */
+    .hero {
+      height: calc(100vh - 72px); /* viewport minus navbar */
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 60px;
+      gap: 40px;
+      background: linear-gradient(180deg, #ffffff 0%, #fbfdff 100%);
+    }
+
+    .hero .left, .hero .right {
+      flex: 1 1 0;
+      min-width: 280px;
+    }
+
+    /* left content */
+    .hero .eyebrow {
+      font-size: 16px;
+      color: #6b7280;
+      margin-bottom: 10px;
+    }
+    .hero h1 {
+      font-size: 44px;
+      line-height: 1.05;
+      color: #2b2b2b;
+      margin-bottom: 16px;
+      font-weight: 700;
+    }
+    .hero h1 .highlight {
+      color: #1e90ff;
+      display: inline-block;
+    }
+    .hero p {
+      color: #6b7280;
+      max-width: 520px;
+      margin-bottom: 22px;
+      font-size: 16px;
+    }
+    .cta {
+      display: inline-block;
+      padding: 12px 20px;
+      background: #1e90ff;
+      color: #fff;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      box-shadow: 0 6px 18px rgba(30,144,255,0.18);
+    }
+
+    /* right image */
+    .hero .right {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .card-img {
+      max-width: 420px;
+      width: 100%;
+      height: auto;
+      filter: drop-shadow(0 12px 24px rgba(0,0,0,0.08));
+    }
+
+    /* Responsive tweaks */
+    @media (max-width: 920px) {
+      .hero { padding: 30px; gap: 24px; flex-direction: column-reverse; height: auto; min-height: calc(100vh - 72px); }
+      .navbar .nav { gap: 16px; font-size: 14px; left: 50%; transform: translate(-50%, -50%); }
+      .hero h1 { font-size: 32px; text-align: center; }
+      .hero p { text-align: center; margin-left: auto; margin-right: auto; }
+      .navbar .logo { left: 16px; }
+      .navbar .user { right: 16px; }
+    }
+
+    @media (max-width: 480px) {
+      .navbar .nav { display: none; } /* hide center links on small screens */
+    }
+  </style>
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">Logo</div>
+
+    <ul class="nav" aria-label="Primary navigation">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">About Us</a></li>
+      <li><a href="#">Contact Us</a></li>
+    </ul>
+
+    <div class="user">Username</div>
+  </header>
+
+  <main class="hero" role="main">
+    <div class="left">
+      <div class="eyebrow"></div>
+      <h1>
+        Revitalize Your <br />
+        Clothes with Expert <br />
+        <span class="highlight">Laundry Services!</span>
+      </h1>
+      <p>
+        From premium dry cleaning to swift wash and fold, we deliver care and convenience.
+        Schedule a pickup and rediscover the freshness of your clothes today!
+      </p>
+      <a class="cta" href="#">Book a service today!</a>
+    </div>
+
+    <div class="right">
+      <!-- Use any laundry-related image URL. Replace with your own image if you want -->
+      <img class="card-img" alt="Laundry illustration"
+           src="https://png.pngtree.com/png-vector/20250221/ourmid/pngtree-modern-white-washing-machine-with-laundry-basket-and-stack-of-clean-png-image_15551954.png">
+    </div>
+  </main>
+
+</body>
+</html>
+
